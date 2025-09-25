@@ -1,0 +1,1 @@
+# This model will try to set a standard for the confidence in a player. 

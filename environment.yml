@@ -1,0 +1,15 @@
+name: tennis-confidence
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - matplotlib
+  - jupyterlab
+  - numpy
+  - pandas
+  - ipykernel
+  - pyarrow
+  - scikit-learn
+prefix: /opt/miniconda3/envs/tennis-confidence
